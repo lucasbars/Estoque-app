@@ -267,15 +267,17 @@ export function ProductsPage() {
                 </TableCell>
                 <TableCell className="flex gap-2">
                   <Button
-                    variant="outline"
+                    variant="ghost"
                     size="sm"
+                    className="cursor-pointer text-gray-500 hover:text-gray-700"
                     onClick={() => handleOpen(product)}
                   >
                     <Pencil className="w-4 h-4" />
                   </Button>
                   <Button
-                    variant="destructive"
+                    variant="ghost"
                     size="sm"
+                    className="cursor-pointer text-red-400 hover:text-red-600"
                     onClick={() => handleDelete(product.id)}
                   >
                     <Trash2 className="w-4 h-4" />

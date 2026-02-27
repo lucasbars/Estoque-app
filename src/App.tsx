@@ -17,7 +17,7 @@ function App() {
             <Route path="/production" element={<ProductionPage />} />
           </Routes>
         </main>
-        <Toaster />
+        <Toaster position="top-right" richColors />
       </div>
     </BrowserRouter>
   );
